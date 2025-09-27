@@ -1,0 +1,1395 @@
+{
+  "game_data": {
+    "income_per_round": [650, 650, 650, 650, 650, 650, 813, 995, 1195, 1394, 1708, 1897, 2089, 2371, 2630, 2896, 3164, 3329, 3687, 3947, 4133, 4484, 4782, 5059, 5226, 5561, 5894, 6556, 6822, 7211, 7548, 8085, 8712, 8917, 9829, 10979, 11875, 13214, 14491, 16250, 16771, 18952, 19611, 20889, 22183, 24605, 25321, 26958, 29801, 34559, 37575, 38673.5, 40269, 41193.5, 43391, 45874, 47160, 49019, 51317, 53476, 54399, 55631, 57017, 59843, 60693, 63764, 64769, 65792, 66570, 67961, 70580, 72083, 73587, 74979, 78023, 80691, 82007, 84547, 89409, 96118, 97518, 102884, 107641, 112390, 119434, 122060, 123008, 125635, 128949, 131120, 131460, 135651, 140188, 142135, 149802, 153520, 163475, 164893, 174546, 177374, 178909],
+    
+    "bloon_rounds": [
+      {
+        "round": 1,
+        "rbe": 20,
+        "bloons": {
+          "red": 20,
+          "blue": 0,
+          "green": 0,
+          "camo_green": 0,
+          "camo_regen_green": 0,
+          "yellow": 0,
+          "regen_yellow": 0,
+          "camo_yellow": 0,
+          "pink": 0,
+          "regen_pink": 0,
+          "camo_pink": 0,
+          "black": 0,
+          "regen_black": 0,
+          "white": 0,
+          "camo_white": 0,
+          "camo_regen_white": 0,
+          "purple": 0,
+          "camo_purple": 0,
+          "camo_regen_purple": 0,
+          "zebra": 0,
+          "regen_zebra": 0,
+          "lead": 0,
+          "fortified_lead": 0,
+          "camo_lead": 0,
+          "camo_fortified_lead": 0,
+          "camo_regen_fortified_lead": 0,
+          "rainbow": 0,
+          "regen_rainbow": 0,
+          "camo_rainbow": 0,
+          "camo_regen_rainbow": 0,
+          "ceramic": 0,
+          "fortified_ceramic": 0,
+          "camo_ceramics": 0,
+          "regen_ceramic": 0,
+          "camo_regen_fortified_ceramic": 0,
+          "camo_fortified_ceramic": 0,
+          "moab": 0,
+          "fortified_moab": 0,
+          "bfb": 0,
+          "fortified_bfb": 0,
+          "zomg": 0,
+          "fortified_zomg": 0,
+          "bad": 0,
+          "fortified_bad": 0,
+          "ddt": 0,
+          "fortified_ddt": 0
+        }
+      }
+    ],
+    
+    "towers": {
+      "dart_monkey": {
+        "name": "Dart Monkey",
+        "base_cost": [170, 200, 215, 240],
+        "size": "small",
+        "base_attack": {
+          "name": "dart attack",
+          "damage": 1,
+          "pierce": 2,
+          "range": 32,
+          "reload": 0.95,
+          "type": "sharp"
+        },
+        "upgrades": {
+          "top_path": {
+            "tier_1": {
+              "name": "Sharp Shots",
+              "cost": [120, 140, 150, 170],
+              "effect": "dart attack buffed: +1p (3p)"
+            },
+            "tier_2": {
+              "name": "Razor Sharp Shots",
+              "cost": [185, 220, 235, 265],
+              "effect": "dart attack buffed: +2p (5p)"
+            },
+            "tier_3": {
+              "name": "Spike-o-pult",
+              "cost": [255, 300, 325, 360],
+              "effect": "dart attack replaced by spikeball",
+              "attack": {
+                "damage": 1,
+                "ceramic_damage": 1,
+                "pierce": 22,
+                "range": 32,
+                "reload": 1.15,
+                "type": "shatter",
+                "special": "can rebound off walls"
+              }
+            },
+            "tier_4": {
+              "name": "Juggernaut",
+              "cost": [1530, 1800, 1945, 2160],
+              "effect": "spikeball attack replaced by juggernaut",
+              "attack": {
+                "damage": 2,
+                "ceramic_damage": 3,
+                "fortified_damage": 2,
+                "pierce": 50,
+                "range": 36.8,
+                "reload": 1,
+                "type": "normal",
+                "special": "can rebound, and rehit bloons after rebounding, applies knockback status"
+              }
+            },
+            "tier_5": {
+              "name": "Ultra-Juggernaut",
+              "cost": [12750, 15000, 16200, 18000],
+              "effect": "juggernaut attack replaced by ultrajugg",
+              "attack": {
+                "damage": 5,
+                "ceramic_damage": 8,
+                "fortified_damage": 5,
+                "lead_damage": 20,
+                "pierce": 200,
+                "reload": 1,
+                "type": "normal",
+                "special": "can rebound, and rehit bloons after rebounding, applies knockback status, emits minijugg on 50%p and 100%p"
+              },
+              "secondary_attack": {
+                "name": "minijugg attack",
+                "damage": 2,
+                "ceramic_damage": 3,
+                "fortified_damage": 2,
+                "projectiles": 6,
+                "pierce": 50,
+                "type": "normal",
+                "special": "can rebound, and rehit bloons after rebounding"
+              }
+            }
+          },
+          "middle_path": {
+            "tier_1": {
+              "name": "Quick Shots",
+              "cost": [85, 100, 110, 120],
+              "effect": "dart attack buffed: ×0.85s (0.8075s)"
+            },
+            "tier_2": {
+              "name": "Very Quick Shots",
+              "cost": [160, 190, 205, 230],
+              "effect": "dart attack buffed: ×0.788235s (0.6365s)"
+            },
+            "tier_3": {
+              "name": "Triple Shot",
+              "cost": [340, 400, 430, 480],
+              "effect": "dart attack buffed: 3j/30°"
+            },
+            "tier_4": {
+              "name": "Super Monkey Fan Club",
+              "cost": [6800, 8000, 8640, 9600],
+              "effect": "dart attack buffed: ×0.75s (0.477375s)",
+              "ability": {
+                "name": "fan-club ability",
+                "cooldown": 50,
+                "duration": 15,
+                "effect": "transforms 10 nearest dart monkeys (with upgrades up to 242) into superfans"
+              }
+            },
+            "tier_5": {
+              "name": "Plasma Monkey Fan Club",
+              "cost": [38250, 45000, 48600, 54000],
+              "effect": "fan-club ability replaced by plasma-club",
+              "ability": {
+                "name": "plasma-club ability",
+                "cooldown": 50,
+                "duration": 15,
+                "effect": "transforms 20 nearest dart monkeys (with upgrades up to 252) into superfans"
+              }
+            }
+          },
+          "bottom_path": {
+            "tier_1": {
+              "name": "Long Range Darts",
+              "cost": [75, 90, 95, 110],
+              "effect": "dart attack buffed: +25%r (40r)"
+            },
+            "tier_2": {
+              "name": "Enhanced Eyesight",
+              "cost": [170, 200, 215, 240],
+              "effect": "dart attack buffed: +25%r (48r), increased projectile speed, can see camo"
+            },
+            "tier_3": {
+              "name": "Crossbow",
+              "cost": [530, 625, 675, 750],
+              "effect": "dart attack replaced by bolt",
+              "attack": {
+                "damage": 3,
+                "pierce": 3,
+                "range": 56
+              }
+            },
+            "tier_4": {
+              "name": "Sharp Shooter",
+              "cost": [1700, 2000, 2160, 2400],
+              "effect": "bolt attack buffed: +3d (6d), +4r (60r), 0.6s, 50d crit every 10 shots"
+            },
+            "tier_5": {
+              "name": "Crossbow Master",
+              "cost": [18275, 21500, 23220, 25800],
+              "effect": "bolt attack buffed: +5p (8p), +20r (80r), 0.16s, normal type, crit now occurs every 5 shots"
+            }
+          }
+        },
+        "paragon": {
+          "name": "Apex Plasma Master",
+          "cost": [297500, 350000, 378000, 420000],
+          "attack": {
+            "name": "triple-jugg attack",
+            "damage": 20,
+            "ceramic_damage": 30,
+            "boss_damage": 80,
+            "projectiles": 3,
+            "pierce": 200,
+            "range": 85,
+            "reload": 0.35,
+            "type": "normal",
+            "can_see_camo": true,
+            "special": "on 50%p: juggernaut, on 100%p: juggernaut"
+          },
+          "secondary_attack": {
+            "name": "juggernaut attack",
+            "damage": 20,
+            "ceramic_damage": 30,
+            "boss_damage": 80,
+            "projectiles": 6,
+            "pierce": 200,
+            "type": "normal",
+            "can_see_camo": true
+          }
+        }
+      },
+      
+      "boomerang_monkey": {
+        "name": "Boomerang Monkey",
+        "base_cost": [275, 325, 350, 390],
+        "size": "medium",
+        "base_attack": {
+          "name": "boomerang attack",
+          "damage": 1,
+          "pierce": 4,
+          "range": 43,
+          "reload": 1.2,
+          "type": "sharp",
+          "special": "follows an anticlockwise arc instead of a straight line"
+        },
+        "upgrades": {
+          "top_path": {
+            "tier_1": {
+              "name": "Improved Rangs",
+              "cost": [170, 200, 215, 240],
+              "effect": "boomerang attack buffed: +4p (8p)"
+            },
+            "tier_2": {
+              "name": "Glaives",
+              "cost": [240, 280, 300, 335],
+              "effect": "boomerang attack buffed: +5p (13p)"
+            },
+            "tier_3": {
+              "name": "Glaive Ricochet",
+              "cost": [1020, 1200, 1295, 1440],
+              "effect": "boomerang attack replaced by glaive",
+              "attack": {
+                "damage": 1,
+                "pierce": 60,
+                "range": 43,
+                "reload": 1.2,
+                "type": "sharp",
+                "special": "jumps to a nearby (90 units) target after hitting"
+              }
+            },
+            "tier_4": {
+              "name": "M.O.A.R Glaives",
+              "cost": [2550, 3000, 3240, 3600],
+              "effect": "glaive attack buffed: +1cd (1d, 1cd), +40p (100p), ×0.5s (0.6s), can jump up to 180 units"
+            },
+            "tier_5": {
+              "name": "Glaive Lord",
+              "cost": [27540, 32400, 34990, 38880],
+              "effect": "glaive attack buffed: +7d, +7cd (8d, 8cd), first hit applies shred status",
+              "passive_attack": {
+                "name": "orbital-glaive attack",
+                "damage": 2,
+                "ceramic_damage": 8,
+                "moab_damage": 5,
+                "fortified_damage": 2,
+                "pierce": 80,
+                "range": 30,
+                "reload": 0.1,
+                "type": "sharp",
+                "can_see_camo": true,
+                "can_see_past_obstacles": true
+              }
+            }
+          },
+          "middle_path": {
+            "tier_1": {
+              "name": "Faster Throwing",
+              "cost": [150, 175, 190, 210],
+              "effect": "boomerang attack buffed: ×0.75s (0.9s)"
+            },
+            "tier_2": {
+              "name": "Faster Rangs",
+              "cost": [210, 250, 270, 300],
+              "effect": "boomerang attack buffed: ×0.75s (0.675s), increased projectile speed"
+            },
+            "tier_3": {
+              "name": "Bionic Boomerang",
+              "cost": [1230, 1450, 1565, 1740],
+              "effect": "boomerang attack buffed: +2md (1d, 2md), 0.238s"
+            },
+            "tier_4": {
+              "name": "Turbo Charge",
+              "cost": [3570, 4200, 4535, 5040],
+              "ability": {
+                "name": "turbocharge ability",
+                "cooldown": 45,
+                "duration": 10,
+                "effect": "+1d, 14.2857%s (0.034s)"
+              }
+            },
+            "tier_5": {
+              "name": "Perma Charge",
+              "cost": [29750, 35000, 37800, 42000],
+              "effect": "boomerang attack buffed: +3d (4d, 2md), 0.034s",
+              "ability": {
+                "name": "permacharge ability",
+                "cooldown": 40,
+                "duration": 15,
+                "effect": "+8d (12)"
+              }
+            }
+          },
+          "bottom_path": {
+            "tier_1": {
+              "name": "Long Range Rangs",
+              "cost": [85, 100, 110, 120],
+              "effect": "boomerang attack buffed: +15%r (49.45r)"
+            },
+            "tier_2": {
+              "name": "Red Hot Rangs",
+              "cost": [255, 300, 325, 360],
+              "effect": "all attacks buffed: +1d, normal type"
+            },
+            "tier_3": {
+              "name": "Kylie Boomerang",
+              "cost": [1105, 1300, 1405, 1560],
+              "effect": "boomerang attack replaced by kylie",
+              "attack": {
+                "pierce": 18,
+                "type": "normal",
+                "rehit": 0.3,
+                "special": "travels in a straight line then returns"
+              }
+            },
+            "tier_4": {
+              "name": "MOAB Press",
+              "cost": [2040, 2400, 2590, 2880],
+              "secondary_attack": {
+                "name": "press attack",
+                "damage": 1,
+                "moab_damage": 4,
+                "pierce": 200,
+                "range": 49.45,
+                "reload": 10,
+                "type": "normal",
+                "rehit": 0.1,
+                "special": "only targets blimps below BAD, knocks back blimps"
+              }
+            },
+            "tier_5": {
+              "name": "MOAB Domination",
+              "cost": [42500, 50000, 54000, 60000],
+              "effect": "kylie attack buffed: +10d (12d), ×0.5s (0.6s)",
+              "press_attack": {
+                "damage": 1,
+                "moab_damage": 24,
+                "pierce": 300,
+                "range": 100,
+                "reload": 5,
+                "can_see_past_obstacles": true,
+                "special": "can target BADs, 0.25s stun, lifetime halved so it expires instead of returning"
+              },
+              "explosion_attack": {
+                "name": "explosion attack",
+                "damage": 100,
+                "pierce": 40,
+                "range": 50,
+                "type": "normal",
+                "special": "applies burn status (50d/1s, 4s duration)"
+              }
+            }
+          }
+        },
+        "paragon": {
+          "name": "Glaive Dominus",
+          "cost": [276250, 325000, 351000, 390000],
+          "attack": {
+            "name": "glaive attack",
+            "damage": 20,
+            "boss_damage": 60,
+            "pierce": 100,
+            "range": 75,
+            "reload": 0.04,
+            "type": "normal",
+            "can_see_camo": true,
+            "special": "first hit applies shred status (750md/1.0s, 15.1s duration)"
+          },
+          "orbital_attack": {
+            "name": "orbital-glaive attack",
+            "damage": 42,
+            "ceramic_damage": 20,
+            "moab_damage": 20,
+            "boss_damage": 160,
+            "fortified_damage": 2,
+            "pierce": 1000,
+            "range": 60,
+            "reload": 0.1,
+            "type": "normal",
+            "can_see_camo": true
+          },
+          "press_attack": {
+            "name": "press attack",
+            "damage": 1,
+            "moab_damage": 19,
+            "pierce": 300,
+            "range": 100,
+            "reload": 2.5,
+            "type": "normal",
+            "rehit": 0.1,
+            "can_see_camo": true,
+            "can_see_past_obstacles": true,
+            "special": "can only target blimps, knocks back blimps, 0.25s stun"
+          },
+          "explosion_attack": {
+            "name": "explosion attack",
+            "damage": 2500,
+            "boss_damage": 5000,
+            "pierce": 20,
+            "range": 50,
+            "type": "normal",
+            "can_see_camo": true,
+            "special": "applies burn status (500d/1s, 4s duration)"
+          },
+          "buff": {
+            "name": "dominus buff",
+            "effect": "affects primary towers: 90%s"
+          }
+        }
+      },
+      
+      "bomb_shooter": {
+        "name": "Bomb Shooter",
+        "base_cost": [445, 525, 565, 630],
+        "size": "medium",
+        "base_attack": {
+          "name": "bomb attack",
+          "impact": 1,
+          "range": 40,
+          "reload": 1.5,
+          "on_contact": "explosion"
+        },
+        "explosion_attack": {
+          "name": "explosion attack",
+          "damage": 1,
+          "pierce": 14,
+          "blast_radius": 12,
+          "type": "explosion"
+        },
+        "upgrades": {
+          "top_path": {
+            "tier_1": {
+              "name": "Bigger Bombs",
+              "cost": [295, 350, 380, 420],
+              "effect": "explosion attack buffed: +6p (20p), +50%r blast (18r)"
+            },
+            "tier_2": {
+              "name": "Heavy Bombs",
+              "cost": [550, 650, 700, 780],
+              "effect": "explosion attack buffed: +1d (2d), +10p (30p)"
+            },
+            "tier_3": {
+              "name": "Really Big Bombs",
+              "cost": [1020, 1200, 1295, 1440],
+              "effect": "explosion attack buffed: +1d (3d), +30p (60p), 27r blast"
+            },
+            "tier_4": {
+              "name": "Bloon Impact",
+              "cost": [3060, 3600, 3890, 4320],
+              "effect": "bomb attack buffed: +3r (43r), explosion attack buffed: applies stun status (1s duration) to bloons"
+            },
+            "tier_5": {
+              "name": "Bloon Crush",
+              "cost": [46750, 55000, 59400, 66000],
+              "effect": "explosion attack buffed: +9d (12d), normal type, stun buffed: 2s duration, can affect blimps"
+            }
+          },
+          "middle_path": {
+            "tier_1": {
+              "name": "Faster Reload",
+              "cost": [210, 250, 270, 300],
+              "effect": "bomb attack buffed: ×0.75s (1.125s)"
+            },
+            "tier_2": {
+              "name": "Missile Launcher",
+              "cost": [340, 400, 430, 480],
+              "effect": "bomb attack buffed: +4r (44r), ×0.733333s (0.825s), increased projectile speed"
+            },
+            "tier_3": {
+              "name": "MOAB Mauler",
+              "cost": [935, 1100, 1190, 1320],
+              "effect": "bomb attack buffed: +5r (49r), explosion attack buffed: +15md (1d, 15md)"
+            },
+            "tier_4": {
+              "name": "MOAB Assassin",
+              "cost": [2720, 3200, 3455, 3840],
+              "effect": "bomb attack buffed: +5r (54r), explosion attack buffed: +4cd, +15md (1d, 4cd, 30md)",
+              "ability": {
+                "name": "assassinate ability",
+                "cooldown": 30,
+                "attack": {
+                  "damage": 750,
+                  "impact": 1,
+                  "range": "infinite",
+                  "seeking": "weak",
+                  "priority": "strong",
+                  "can_see_past_obstacles": true
+                }
+              }
+            },
+            "tier_5": {
+              "name": "MOAB Eliminator",
+              "cost": [21250, 25000, 27000, 30000],
+              "effect": "explosion attack buffed: +69md (1d, 4cd, 99md), normal type",
+              "ability": {
+                "name": "eliminate ability",
+                "cooldown": 10,
+                "attack": {
+                  "damage": 4500
+                }
+              }
+            }
+          },
+          "bottom_path": {
+            "tier_1": {
+              "name": "Extra Range",
+              "cost": [170, 200, 215, 240],
+              "effect": "bomb attack buffed: +7r (47r)"
+            },
+            "tier_2": {
+              "name": "Frag Bombs",
+              "cost": [255, 300, 325, 360],
+              "effect": "bomb attack buffed: +2r (49r), on contact: frag, explosion attack buffed: normal type",
+              "frag_attack": {
+                "name": "frag attack",
+                "damage": 1,
+                "projectiles": 8,
+                "impact": 1,
+                "type": "sharp",
+                "special": "damage cannot be buffed"
+              }
+            },
+            "tier_3": {
+              "name": "Cluster Bombs",
+              "cost": [680, 800, 865, 960],
+              "effect": "bomb attack buffed: on contact: explosion, on contact: cluster",
+              "cluster_attack": {
+                "name": "cluster attack",
+                "projectiles": 8,
+                "on_expire": "subexplosion"
+              },
+              "subexplosion_attack": {
+                "name": "subexplosion attack",
+                "damage": 1,
+                "pierce": 8,
+                "blast_radius": 15,
+                "type": "normal"
+              }
+            },
+            "tier_4": {
+              "name": "Recursive Cluster",
+              "cost": [2380, 2800, 3025, 3360],
+              "effect": "bomb attack buffed: every 2 attacks replaced by superbomb, explosion attack buffed: +1fd (1d, 1fd), subexplosion attack buffed: +1fd (1d, 1fd)"
+            },
+            "tier_5": {
+              "name": "Bomb Blitz",
+              "cost": [29750, 35000, 37800, 42000],
+              "effect": "bomb attack buffed: every attack replaced by superbomb, explosion attack buffed: +4d, +4fd (5d, 5fd), normal type",
+              "ability": {
+                "name": "bomb-blitz ability",
+                "cooldown": 40,
+                "trigger": "leak",
+                "attack": {
+                  "damage": 2000,
+                  "pierce": "infinite",
+                  "range": "infinite",
+                  "type": "normal",
+                  "can_see_camo": true,
+                  "special": "additionally destroys anything remaining below BFB"
+                }
+              }
+            }
+          }
+        }
+      },
+      
+      "tack_shooter": {
+        "name": "Tack Shooter",
+        "base_cost": [240, 280, 300, 335],
+        "size": "small",
+        "base_attack": {
+          "name": "tack attack",
+          "damage": 1,
+          "projectiles": 8,
+          "pierce": 1,
+          "range": 23,
+          "reload": 1.4,
+          "type": "sharp"
+        },
+        "upgrades": {
+          "top_path": {
+            "tier_1": {
+              "name": "Faster Shooting",
+              "cost": [125, 150, 160, 180],
+              "effect": "tack attack buffed: ×0.75s (1.05s)"
+            },
+            "tier_2": {
+              "name": "Even Faster Shooting",
+              "cost": [255, 300, 325, 360],
+              "effect": "tack attack buffed: ×0.75s (0.7875s)"
+            },
+            "tier_3": {
+              "name": "Hot Shots",
+              "cost": [510, 600, 650, 720],
+              "effect": "tack attack buffed: +1d (2d), ×0.8s (0.63s), normal type"
+            },
+            "tier_4": {
+              "name": "Ring of Fire",
+              "cost": [2975, 3500, 3780, 4200],
+              "effect": "tack attack replaced by ring-of-fire",
+              "attack": {
+                "name": "ring-of-fire",
+                "damage": 5,
+                "projectiles": 1,
+                "pierce": 40,
+                "reload": 0.315,
+                "type": "fire"
+              }
+            },
+            "tier_5": {
+              "name": "Inferno Ring",
+              "cost": [38675, 45500, 49140, 54600],
+              "effect": "ring-of-fire attack buffed: +3d, +4md (8d, 4md), +50%r (34.5r), 0.1s",
+              "meteor_attack": {
+                "name": "meteor attack",
+                "damage": 700,
+                "pierce": 1,
+                "range": "infinite",
+                "reload": 4,
+                "type": "fire",
+                "seeking": "moderate",
+                "can_see_camo": true,
+                "can_see_past_obstacles": true,
+                "on_contact": "explosion",
+                "burn_status": "50d/1.0s, fire type, 4.1s duration"
+              },
+              "explosion_attack": {
+                "name": "explosion attack",
+                "damage": 50,
+                "pierce": 10,
+                "blast_radius": 18,
+                "type": "explosion"
+              }
+            }
+          },
+          "middle_path": {
+            "tier_1": {
+              "name": "Long Range Tacks",
+              "cost": [85, 100, 110, 120],
+              "effect": "tack attack buffed: +17%r (26.91r), increased projectile speed"
+            },
+            "tier_2": {
+              "name": "Super Range Tacks",
+              "cost": [190, 225, 245, 270],
+              "effect": "tack attack buffed: +1p (2p), +17%r (30.82r)"
+            },
+            "tier_3": {
+              "name": "Blade Shooter",
+              "cost": [465, 550, 595, 660],
+              "effect": "tack attack replaced by blade",
+              "attack": {
+                "pierce": 6,
+                "reload": 1.19,
+                "type": "sharp"
+              }
+            },
+            "tier_4": {
+              "name": "Blade Maelstrom",
+              "cost": [2295, 2700, 2915, 3240],
+              "ability": {
+                "name": "maelstrom ability",
+                "cooldown": 20,
+                "duration": 3,
+                "attack": {
+                  "name": "maelstrom attack",
+                  "damage": 1,
+                  "projectiles": 2,
+                  "pierce": 200,
+                  "reload": 0.033333333,
+                  "type": "sharp",
+                  "can_see_past_obstacles": true
+                }
+              }
+            },
+            "tier_5": {
+              "name": "Super Maelstrom",
+              "cost": [12750, 15000, 16200, 18000],
+              "effect": "blade attack buffed: +1d (2d), normal type",
+              "ability": {
+                "name": "super-maelstrom ability",
+                "duration": 9,
+                "attack": {
+                  "damage": 2,
+                  "projectiles": 4,
+                  "pierce": 500,
+                  "type": "normal"
+                }
+              }
+            }
+          },
+          "bottom_path": {
+            "tier_1": {
+              "name": "More Tacks",
+              "cost": [85, 100, 110, 120],
+              "effect": "tack attack buffed: +2j (10j)"
+            },
+            "tier_2": {
+              "name": "Even More Tacks",
+              "cost": [85, 100, 110, 120],
+              "effect": "tack attack buffed: +2j (12j)"
+            },
+            "tier_3": {
+              "name": "Tack Sprayer",
+              "cost": [380, 450, 485, 540],
+              "effect": "tack attack buffed: +4j (16j), ×0.75s (1.05s)"
+            },
+            "tier_4": {
+              "name": "Overdrive",
+              "cost": [2720, 3200, 3455, 3840],
+              "effect": "tack attack buffed: +1p (2p), ×0.333333s (0.35s)"
+            },
+            "tier_5": {
+              "name": "The Tack Zone",
+              "cost": [17000, 20000, 21600, 24000],
+              "effect": "tack attack buffed: +1md (1d, 1md), +16j (32j), +2p (4p), +7r (30r), ×0.75s (0.2625s), increased projectile speed"
+            }
+          }
+        }
+      },
+      
+      "ice_monkey": {
+        "name": "Ice Monkey",
+        "base_cost": [425, 500, 540, 600],
+        "size": "small",
+        "base_attack": {
+          "name": "freeze attack",
+          "damage": 1,
+          "pierce": 30,
+          "range": 20,
+          "reload": 2.4,
+          "type": "cold",
+          "special": "cannot target blimps or frozen bloons, applies frozen status (1.5s duration)"
+        }
+      },
+      
+      "glue_gunner": {
+        "name": "Glue Gunner",
+        "base_cost": [190, 225, 245, 270],
+        "size": "small",
+        "base_attack": {
+          "name": "glue attack",
+          "pierce": 1,
+          "range": 46,
+          "reload": 1,
+          "special": "applies glue status (slow: 50%, duration: 2.5s)"
+        }
+      },
+      
+      "sniper_monkey": {
+        "name": "Sniper Monkey",
+        "base_cost": [295, 350, 380, 420],
+        "size": "small",
+        "base_attack": {
+          "name": "bullet attack",
+          "damage": 1,
+          "pierce": 1,
+          "range": "infinite",
+          "reload": 2.2,
+          "type": "sharp",
+          "can_see_past_obstacles": true,
+          "special": "can see camo"
+        }
+      },
+      
+      "monkey_sub": {
+        "name": "Monkey Sub",
+        "base_cost": [295, 350, 380, 420],
+        "size": "small",
+        "base_attack": {
+          "name": "dart attack",
+          "damage": 1,
+          "pierce": 2,
+          "range": 35,
+          "reload": 0.75,
+          "type": "sharp",
+          "special": "can be submerged in water"
+        }
+      },
+      
+      "monkey_buccaneer": {
+        "name": "Monkey Buccaneer",
+        "base_cost": [445, 525, 565, 630],
+        "size": "medium",
+        "base_attack": {
+          "name": "bullet attack",
+          "damage": 1,
+          "pierce": 2,
+          "range": 45,
+          "reload": 1.2,
+          "type": "sharp",
+          "special": "can be placed on water"
+        }
+      },
+      
+      "monkey_ace": {
+        "name": "Monkey Ace",
+        "base_cost": [765, 900, 970, 1080],
+        "size": "large",
+        "base_attack": {
+          "name": "dart attack",
+          "damage": 1,
+          "pierce": 2,
+          "range": 45,
+          "reload": 0.5,
+          "type": "sharp",
+          "special": "flies in a fixed path"
+        }
+      },
+      
+      "heli_pilot": {
+        "name": "Heli Pilot",
+        "base_cost": [1530, 1800, 1945, 2160],
+        "size": "large",
+        "base_attack": {
+          "name": "dart attack",
+          "damage": 1,
+          "pierce": 2,
+          "range": 45,
+          "reload": 0.5,
+          "type": "sharp",
+          "special": "can be manually controlled"
+        }
+      },
+      
+      "mortar_monkey": {
+        "name": "Mortar Monkey",
+        "base_cost": [680, 800, 865, 960],
+        "size": "medium",
+        "base_attack": {
+          "name": "shell attack",
+          "damage": 1,
+          "pierce": 40,
+          "range": 35,
+          "reload": 3.5,
+          "type": "explosion",
+          "special": "manual targeting only"
+        }
+      },
+      
+      "dartling_gunner": {
+        "name": "Dartling Gunner",
+        "base_cost": [765, 900, 970, 1080],
+        "size": "medium",
+        "base_attack": {
+          "name": "dart attack",
+          "damage": 1,
+          "pierce": 2,
+          "range": 60,
+          "reload": 0.3,
+          "type": "sharp",
+          "special": "can be manually aimed"
+        }
+      },
+      
+      "wizard_monkey": {
+        "name": "Wizard Monkey",
+        "base_cost": [340, 400, 430, 480],
+        "size": "small",
+        "base_attack": {
+          "name": "energy bolt attack",
+          "damage": 1,
+          "pierce": 2,
+          "range": 40,
+          "reload": 1.2,
+          "type": "energy",
+          "special": "can see camo"
+        }
+      },
+      
+      "super_monkey": {
+        "name": "Super Monkey",
+        "base_cost": [2125, 2500, 2700, 3000],
+        "size": "medium",
+        "base_attack": {
+          "name": "plasma blast attack",
+          "damage": 1,
+          "pierce": 1,
+          "range": 50,
+          "reload": 0.06,
+          "type": "plasma",
+          "special": "can see camo"
+        }
+      },
+      
+      "ninja_monkey": {
+        "name": "Ninja Monkey",
+        "base_cost": [445, 525, 565, 630],
+        "size": "small",
+        "base_attack": {
+          "name": "shuriken attack",
+          "damage": 1,
+          "pierce": 2,
+          "range": 44,
+          "reload": 0.7,
+          "type": "sharp",
+          "special": "can see camo"
+        }
+      },
+      
+      "alchemist": {
+        "name": "Alchemist",
+        "base_cost": [510, 600, 650, 720],
+        "size": "small",
+        "base_attack": {
+          "name": "acid attack",
+          "damage": 1,
+          "pierce": 1,
+          "range": 45,
+          "reload": 1.1,
+          "type": "acid",
+          "special": "applies acid status (1d/1.0s, acid type, 3.1s duration)"
+        }
+      },
+      
+      "druid": {
+        "name": "Druid",
+        "base_cost": [340, 400, 430, 480],
+        "size": "small",
+        "base_attack": {
+          "name": "thorn attack",
+          "damage": 1,
+          "pierce": 1,
+          "range": 35,
+          "reload": 1,
+          "type": "sharp"
+        }
+      },
+      
+      "banana_farm": {
+        "name": "Banana Farm",
+        "base_cost": [1105, 1300, 1405, 1560],
+        "size": "medium",
+        "base_attack": {
+          "name": "banana production",
+          "income": 160,
+          "reload": 1,
+          "special": "generates bananas that provide cash"
+        }
+      },
+      
+      "spike_factory": {
+        "name": "Spike Factory",
+        "base_cost": [935, 1100, 1190, 1320],
+        "size": "small",
+        "base_attack": {
+          "name": "spike pile attack",
+          "damage": 1,
+          "pierce": 1,
+          "range": 34,
+          "reload": 5,
+          "type": "sharp",
+          "special": "creates a pile of spikes that can be used by bloons"
+        }
+      },
+      
+      "monkey_village": {
+        "name": "Monkey Village",
+        "base_cost": [1105, 1300, 1405, 1560],
+        "size": "large",
+        "base_attack": {
+          "name": "buff aura",
+          "range": 40,
+          "special": "provides buffs to nearby monkeys"
+        }
+      },
+      
+      "engineer_monkey": {
+        "name": "Engineer Monkey",
+        "base_cost": [340, 400, 430, 480],
+        "size": "small",
+        "base_attack": {
+          "name": "rivet attack",
+          "damage": 1,
+          "pierce": 2,
+          "range": 46,
+          "reload": 0.7,
+          "type": "sharp"
+        }
+      }
+    },
+    
+    "heroes": {
+      "quincy": {
+        "name": "Quincy",
+        "cost": [540, 650, 700, 780],
+        "base_attack": {
+          "name": "bow attack",
+          "damage": 1,
+          "pierce": 2,
+          "range": 46,
+          "reload": 0.95,
+          "type": "sharp"
+        },
+        "level_3": {
+          "name": "Rapid Shot",
+          "effect": "bow attack buffed: ×0.5s (0.475s)"
+        },
+        "level_10": {
+          "name": "Storm of Arrows",
+          "ability": {
+            "name": "storm of arrows ability",
+            "cooldown": 40,
+            "attack": {
+              "damage": 1,
+              "projectiles": 100,
+              "pierce": 20,
+              "type": "sharp",
+              "can_see_camo": true
+            }
+          }
+        }
+      },
+      
+      "gwendolin": {
+        "name": "Gwendolin",
+        "cost": [595, 700, 755, 840],
+        "base_attack": {
+          "name": "flame attack",
+          "damage": 1,
+          "pierce": 3,
+          "range": 50,
+          "reload": 0.75,
+          "type": "fire"
+        }
+      },
+      
+      "striker_jones": {
+        "name": "Striker Jones",
+        "cost": [595, 700, 755, 840],
+        "base_attack": {
+          "name": "bomb attack",
+          "damage": 1,
+          "pierce": 20,
+          "range": 46,
+          "reload": 1.2,
+          "type": "explosion"
+        }
+      },
+      
+      "obyn_greenfoot": {
+        "name": "Obyn Greenfoot",
+        "cost": [595, 700, 755, 840],
+        "base_attack": {
+          "name": "bramble attack",
+          "damage": 1,
+          "pierce": 30,
+          "range": 50,
+          "reload": 2.5,
+          "type": "sharp"
+        }
+      },
+      
+      "captain_churchill": {
+        "name": "Captain Churchill",
+        "cost": [1785, 2100, 2265, 2520],
+        "base_attack": {
+          "name": "shell attack",
+          "damage": 1,
+          "pierce": 40,
+          "range": 55,
+          "reload": 0.5,
+          "type": "explosion"
+        }
+      },
+      
+      "benjamin": {
+        "name": "Benjamin",
+        "cost": [1020, 1200, 1295, 1440],
+        "base_attack": {
+          "name": "trojan attack",
+          "damage": 1,
+          "pierce": 1,
+          "range": 40,
+          "reload": 1,
+          "type": "normal",
+          "special": "generates income and applies trojan status"
+        }
+      },
+      
+      "ezili": {
+        "name": "Ezili",
+        "cost": [595, 700, 755, 840],
+        "base_attack": {
+          "name": "dart attack",
+          "damage": 1,
+          "pierce": 2,
+          "range": 46,
+          "reload": 1.2,
+          "type": "sharp"
+        }
+      },
+      
+      "pat_fusty": {
+        "name": "Pat Fusty",
+        "cost": [680, 800, 865, 960],
+        "base_attack": {
+          "name": "slap attack",
+          "damage": 1,
+          "pierce": 10,
+          "range": 14,
+          "reload": 0.8,
+          "type": "normal"
+        }
+      },
+      
+      "adora": {
+        "name": "Adora",
+        "cost": [595, 700, 755, 840],
+        "base_attack": {
+          "name": "arrow attack",
+          "damage": 1,
+          "pierce": 2,
+          "range": 46,
+          "reload": 0.75,
+          "type": "sharp"
+        }
+      },
+      
+      "admiral_brickell": {
+        "name": "Admiral Brickell",
+        "cost": [680, 800, 865, 960],
+        "base_attack": {
+          "name": "mine attack",
+          "damage": 1,
+          "pierce": 1,
+          "range": 45,
+          "reload": 1,
+          "type": "explosion"
+        }
+      },
+      
+      "etienne": {
+        "name": "Etienne",
+        "cost": [680, 800, 865, 960],
+        "base_attack": {
+          "name": "drone attack",
+          "damage": 1,
+          "pierce": 1,
+          "range": 50,
+          "reload": 0.5,
+          "type": "sharp"
+        }
+      },
+      
+      "sauda": {
+        "name": "Sauda",
+        "cost": [595, 700, 755, 840],
+        "base_attack": {
+          "name": "sword attack",
+          "damage": 1,
+          "pierce": 3,
+          "range": 12,
+          "reload": 0.3,
+          "type": "sharp"
+        }
+      },
+      
+      "psi": {
+        "name": "Psi",
+        "cost": [595, 700, 755, 840],
+        "base_attack": {
+          "name": "psionic blast attack",
+          "damage": 1,
+          "pierce": 999,
+          "range": "infinite",
+          "reload": 1,
+          "type": "energy"
+        }
+      },
+      
+      "geraldo": {
+        "name": "Geraldo",
+        "cost": [595, 700, 755, 840],
+        "base_attack": {
+          "name": "dart attack",
+          "damage": 1,
+          "pierce": 2,
+          "range": 46,
+          "reload": 1.2,
+          "type": "sharp"
+        }
+      }
+    },
+    
+    "bloon_types": {
+      "red": {
+        "health": 1,
+        "speed": 1,
+        "rbe": 1,
+        "immunities": [],
+        "children": []
+      },
+      "blue": {
+        "health": 1,
+        "speed": 1.4,
+        "rbe": 1,
+        "immunities": [],
+        "children": ["red"]
+      },
+      "green": {
+        "health": 1,
+        "speed": 1.8,
+        "rbe": 1,
+        "immunities": [],
+        "children": ["blue"]
+      },
+      "yellow": {
+        "health": 1,
+        "speed": 3.2,
+        "rbe": 1,
+        "immunities": [],
+        "children": ["green"]
+      },
+      "pink": {
+        "health": 1,
+        "speed": 3.5,
+        "rbe": 1,
+        "immunities": [],
+        "children": ["yellow"]
+      },
+      "black": {
+        "health": 1,
+        "speed": 1.8,
+        "rbe": 1,
+        "immunities": ["explosion"],
+        "children": ["pink", "pink"]
+      },
+      "white": {
+        "health": 1,
+        "speed": 2,
+        "rbe": 1,
+        "immunities": ["cold", "energy"],
+        "children": ["white", "white"]
+      },
+      "purple": {
+        "health": 1,
+        "speed": 3,
+        "rbe": 1,
+        "immunities": ["energy", "plasma"],
+        "children": ["purple", "purple"]
+      },
+      "lead": {
+        "health": 1,
+        "speed": 1,
+        "rbe": 1,
+        "immunities": ["sharp"],
+        "children": ["black"]
+      },
+      "zebra": {
+        "health": 1,
+        "speed": 1.8,
+        "rbe": 1,
+        "immunities": ["explosion", "cold", "energy"],
+        "children": ["black", "white"]
+      },
+      "rainbow": {
+        "health": 1,
+        "speed": 2.2,
+        "rbe": 1,
+        "immunities": [],
+        "children": ["zebra", "zebra"]
+      },
+      "ceramic": {
+        "health": 10,
+        "speed": 2.5,
+        "rbe": 10,
+        "immunities": [],
+        "children": ["rainbow", "rainbow"]
+      },
+      "moab": {
+        "health": 200,
+        "speed": 1,
+        "rbe": 200,
+        "immunities": ["stun", "knockback"],
+        "children": ["ceramic", "ceramic", "ceramic", "ceramic"]
+      },
+      "bfb": {
+        "health": 700,
+        "speed": 0.75,
+        "rbe": 700,
+        "immunities": ["stun", "knockback"],
+        "children": ["moab", "moab", "moab", "moab"]
+      },
+      "zomg": {
+        "health": 4000,
+        "speed": 0.45,
+        "rbe": 4000,
+        "immunities": ["stun", "knockback"],
+        "children": ["bfb", "bfb", "bfb", "bfb"]
+      },
+      "bad": {
+        "health": 20000,
+        "speed": 0.3,
+        "rbe": 20000,
+        "immunities": ["stun", "knockback", "slow", "cripple", "glue"],
+        "children": ["ddt", "ddt", "ddt", "zomg"]
+      },
+      "ddt": {
+        "health": 400,
+        "speed": 2.5,
+        "rbe": 400,
+        "immunities": ["stun", "knockback"],
+        "properties": ["camo", "black", "lead"],
+        "children": ["ceramic", "ceramic", "ceramic"]
+      }
+    },
+    
+    "game_modes": {
+      "easy": {
+        "name": "Easy",
+        "bloon_speed": 1.0,
+        "moab_speed": 1.0,
+        "health_multiplier": 1.0,
+        "income_multiplier": 1.0
+      },
+      "medium": {
+        "name": "Medium",
+        "bloon_speed": 1.04,
+        "moab_speed": 1.0,
+        "health_multiplier": 1.0,
+        "income_multiplier": 0.85
+      },
+      "hard": {
+        "name": "Hard",
+        "bloon_speed": 1.08,
+        "moab_speed": 1.0,
+        "health_multiplier": 1.0,
+        "income_multiplier": 0.7
+      },
+      "impoppable": {
+        "name": "Impoppable",
+        "bloon_speed": 1.08,
+        "moab_speed": 1.0,
+        "health_multiplier": 1.0,
+        "income_multiplier": 0.5,
+        "special": "no selling, no continues, no income from bloon leaks"
+      },
+      "chimps": {
+        "name": "CHIMPS",
+        "bloon_speed": 1.08,
+        "moab_speed": 1.0,
+        "health_multiplier": 1.0,
+        "income_multiplier": 0.0,
+        "special": "no selling, no continues, no income from bloon leaks, no monkey knowledge, no powers, no insta monkeys"
+      }
+    }
+  }
+}
